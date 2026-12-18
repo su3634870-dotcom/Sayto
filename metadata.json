@@ -1,0 +1,6 @@
+{
+  "name": "SAYTO GTA Studio",
+  "description": "Native Android GTA San Andreas modding workstation with OpenGL ES 3D DFF/TXD editing, handling.cfg physics, Vehicle Transfer Studio, Interactive World Studio, Asset Browser, Batch Editor, and 5-tier validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
